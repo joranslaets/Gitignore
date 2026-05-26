@@ -1,0 +1,76 @@
+﻿bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.VC.db
+*.VC.opendb
+*.ncb
+*.sdf
+*.cache
+*.dbmdl
+
+# Build artifacts
+*.log
+*.tlog
+*.lastbuildstate
+*.ipch
+*.obj
+*.pch
+*.pdb
+*.ilk
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ASP.NET
+appsettings*.json
+ScaffoldingReadMe.txt
+*.Publish.xml
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Temp
+*.tmp
+*.temp
+~$*
+*.swp
+*.swo
+
+# User files
+*.userprefs
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.DotSettings.user
+
+# Backup
+*.bak
+*.orig
+*.old
+*.backup
+*.history
+
+# Solution and launch settings
+WebApplication1.sln
+**/launchSettings.json
